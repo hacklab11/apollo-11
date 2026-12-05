@@ -7,7 +7,7 @@ dependencies = [
     "agent-runtime",
     "a2a-sdk==1.3.1",
     "eye-contracts",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "pydantic==2.14.4",
     "pydantic-ai-slim==2.66.0",
     "protobuf==7.36.2",
