@@ -7,7 +7,7 @@ dependencies = [
     "duckdb==2.0.1",
     "eye-contracts",
     "fastapi==0.165.0",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "networkx==3.7",
     "numpy==2.5.5",
     "pydantic==2.14.4",
